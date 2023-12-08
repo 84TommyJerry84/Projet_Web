@@ -1,13 +1,13 @@
 body {
   font-family: sans-serif;
   margin: auto;
-  max-width: 1280px;
+  max-width: 100vh;
 }
 
 .navbar {
   background-color: #313236;
   border-radius: 2px;
-  max-width: 800px;
+  max-width: 100vh;
 }
 
 .navbar a {
@@ -22,3 +22,24 @@ body {
   color: #ffffff;
 }
 
+/*ajout TB*/
+img {
+padding: 1vh;
+width : 100vh;
+height : 60vh;
+}
+
+h1
+{
+text-align: center;
+font-size:xx-large;
+}
+
+.footer
+{
+text-align:center;
+margin:auto;
+display:flex;
+width : 50vh;
+height : 20vh;
+}
