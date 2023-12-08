@@ -1,93 +1,139 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
+
   <head>
     <meta charset="utf-8">
     <meta name="generator" content="GitLab Pages">
     <title>Covoiturage IUT Lyon 1</title>
     <link rel="stylesheet" href="CSS/style.css">
   </head>
+
   <body>
-    <h1>Hello World!</h1>
+
+    <header></header>
+
     <div class="navbar">
-      <a href="https://pages.gitlab.io/plain-html/">Plain HTML Example</a>
-      <a href="https://gitlab.com/pages/plain-html/">Repository</a>
-      <a href="https://gitlab.com/pages/">Other Examples</a>
+      <a href="./accueil.html">Accueil</a>
+      <a href="./index.html">Index</a>
     </div>
 
+    <h1>S'inscire pour le covoiturage</h1>
+    
     <form action=https://perso.liris.cnrs.fr/pierre-antoine.champin/enseignement/intro-web/_static/formproc/debug method="GET">
+
         <fieldset>
-            <legend>Taille</legend>
-            <label>
-                <input name="taille" type="radio" value="li">
-                Petite
+            <legend>Vous êtes :</legend>
+            
+            <input id="pass" name="status" type="radio" value="pass">
+            <label for="pass">
+                Passager
             </label>
-            <label>
-                <input name="taille" type="radio" checked value="no">
-                Normal
+        
+            <input id="cond" name="status" type="radio" value="cond">
+            <label for="cond">
+                Conducteur
             </label>
-            <label>
-                <input name="taille" type="radio" value="bi">
-                Grande
-            </label>
-            <label>
-                <input name="calzone" type="checkbox" value="ca">
-                Calzone
-            </label>
+        
         </fieldset>
+        
+                <label for="fname">
+            Prénom :
+        </label>
+        <input id="fname" name="fname" type="text">
+
+        <label for="lname">
+            Nom :
+        </label>
+        <input id="lname" name="lname" type="text">
+
+        <label for="age">
+            Âge :
+        </label>
+        <input id="age" name="age" type="number" min="17" max="100">
+
+   10     <label for="sexe">
+            Sexe :
+        </label>
+        <select id="sexe" name="sexe">
+            <option value="NaN">Non spécifié</option>
+            <option value="Ho">Homme</option>
+            <option value="Fe">Femme</option>
+            <option value="Au">Autre</option>
+        </select>
+
+        <label for="mail">
+            Mail :
+        </label>
+        <input id="mail" name="mail" type="text"> 
+
+        <label for="tel">
+            Téléphone :
+        </label>
+        <input id="tel" name="tel" type="text">
+
         <fieldset>
-            <legend>Base</legend>
-            <label>
-                <input name="base" type="radio" checked value="to">
-                Tomate
+            <legend>Où est ce que vous habitez ?</legend>
+
+            <label for="vil">
+                Ville :
             </label>
-            <label>
-                <input name="base" type="radio" value="cr">
-                Crème
+            <input id="vil" name="vil" type="text">
+
+            <label for="adr">
+                Adresse :
             </label>
-        </fieldset>  
-        <fieldset>
-              <legend>Ingredients</legend>
-              <label>
-                  <input name="garniture" type="checkbox" checked value="che">
-                  Fromage
-              </label>
-              <label>
-                  <input name="garniture" type="checkbox" value="ol">
-                  Olive
-              </label>
-              <label>
-                  <input name="garniture" type="checkbox" value="mu">
-                  Champignon
-              </label>
-              <label>
-                  <input name="garniture" type="checkbox" value="ha">
-                  Jambon
-              </label>
-              <label>
-                  <input name="garniture" type="checkbox" value="chi">
-                  Poulet
-              </label>
-              <label>
-                  <input name="garniture" type="checkbox" value="an">
-                  Ananas
-              </label>
+            <input id="adr" name="adr" type="text"> 
+        
         </fieldset>
+
         <fieldset>
-              <legend>Informations sur la livraison</legend>
-              <label>
-                  Mail :
-                  <input name="mail" type="text"> 
-              </label>
-              <label>
-                  Adresse :
-                  <input name="adresse" type="text"> 
-               </label>
-              
+            <legend>Où est ce que vous étudiez ?</legend>
+
+            <label for="camp">
+                Campus :
+            </label>
+            <input id="camp" name="camp" type="text">
+
+            <label for="dep">
+                Département académqiue :
+            </label>
+            <input id="dep" name="dep" type="text">
+
         </fieldset>
-  
-      
-          <button type="submit">Commander</button>
-      </form>
+
+        <fieldset>
+            <legend>Vos horaires :</legend>
+
+            <input id="lu8" name="lu8" type="checkbox">
+            <input id="lu10" name="lu10" type="checkbox">
+            <input id="lu16" name="lu16" type="checkbox">
+            <input id="lu18" name="lu18" type="checkbox">
+
+            <input id="ma8" name="ma8" type="checkbox">
+            <input id="ma10" name="ma10" type="checkbox">
+            <input id="ma16" name="ma16" type="checkbox">
+            <input id="ma18" name="ma18" type="checkbox">
+
+            <input id="me8" name="me8" type="checkbox">
+            <input id="me10" name="me10" type="checkbox">
+            <input id="me16" name="me16" type="checkbox">
+            <input id="me18" name="me18" type="checkbox">
+
+            <input id="je8" name="je8" type="checkbox">
+            <input id="je10" name="je10" type="checkbox">
+            <input id="je16" name="je16" type="checkbox">
+            <input id="je18" name="je18" type="checkbox">
+
+            <input id="ve8" name="ve8" type="checkbox">
+            <input id="ve10" name="ve10" type="checkbox">
+            <input id="ve16" name="ve16" type="checkbox">
+            <input id="ve18" name="ve18" type="checkbox">
+
+        </fieldset>
+
+        <button type="submit">S'inscrire</button>
+
+    </form>
 
   </body>
 </html>
