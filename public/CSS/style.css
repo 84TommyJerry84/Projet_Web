@@ -89,10 +89,16 @@ footer
 }
 p
 {
- 
+  text-shadow:black 1px 1px 1px;
   color:rgb(23, 187, 45);
 }
-img
+
+
+h1, h2, .a *, .b * {
+  text-shadow:black 2px 2px 2px;
+}
+
+img#img_velo
 {
   display: grid; 
   border-radius: 1%;
@@ -101,7 +107,6 @@ img
   margin-right: 3rem;
   margin-left: 2rem;
  
-  
 }
 .logo
 {
