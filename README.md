@@ -22,16 +22,21 @@ la mise en place de la partie responsive.
 
 => Pour tous les points revoir les supports de cours.
 
+Positif :
+
+> les sites mis en avant, qui sont issus de nos recherches. Offrent des alternatives et des solutions pertinentes à la problématique de se déplacer de maniere ecologique.(avoir un velo, le réparer etc...)
+
 
 ### Bastien
 
 Problèmes rencontrés:
 
-> (Dans le formulaire) text-overflow: ""; retourne une erreur lors de la vérification du code CSS sur https://jigsaw.w3.org/css-validator/validator. Cependant nous l'avons délibérement laissé car nous pensons que cela ne pose pas de réel problème technique, et nous n'avons pas trouvé d'alternatives qui coupait le nom des jours cette manière. text-overflow: clip; ne marchait pas car le nom des jours était coupé à la bordure de la case de la table, et changer le margin ou padding ne donnait pas de résultat concluant.
+> (Dans le formulaire) text-overflow: ""; retourne une erreur lors de la vérification du code CSS sur https://jigsaw.w3.org/css-validator/validator. Cependant nous l'avons délibérement laissé car nous pensons que cela ne pose pas de réel problème technique, et nous n'avons pas trouvé d'alternatives qui coupait le nom des jours de cette manière. 
+text-overflow: clip; ne marchait pas car le nom des jours était coupé à la bordure de la case de la table, et changer le margin ou padding ne donnait pas de résultat concluant.
 
 Améliorations possibles:
 
-> (Dans le formulaire) La création de checkbox personnalisées pour remplacer celles de base utilisées dans la table des horaires permettrait la checkbox de couvrir toute la case de son heure/jour correspondant.
+> (Dans le formulaire) La création de checkbox personnalisées pour remplacer celles de base utilisées dans la table des horaires permettrait la checkbox de couvrir toute la case de son heure/jour correspondante.
 
 
 
