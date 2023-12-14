@@ -8,15 +8,15 @@ Problèmes rencontrés :
 
 => reflechir bien avant sur papier et ne pas hesiter à se renseigner dans la docs si il existe une balise ou un attributs plus adaptée à notre cas de figure. (s'inspirer des sites rencontrés, en inspectant le code)
 
-Tout ce qui concernen les dimensions et les unités utilisées.
+>Tout ce qui concernen les dimensions et les unités utilisées.
 
 => Tester, et aussi regarder dans la docs HTML/CSS à quoi correspondent les unités.
 
-L'utilisation des sélécteurs.
+>L'utilisation des sélécteurs.
 
 => Apprendre à affiner la selection, afin d'avoir un site homogéne et à la fois doté d'une personnalisation accru.
 
-la mise en place de la partie responsive.
+>la mise en place de la partie responsive.
 
 => Question du responsive à prendre dés le début.
 
