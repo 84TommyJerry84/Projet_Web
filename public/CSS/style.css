@@ -1,19 +1,19 @@
 body 
 {
-  background: url('') center/cover no-repeat; /* Remplacez 'votre-image-de-fond.jpg' par le chemin de votre image */
   font-family:Verdana, Geneva, Tahoma, sans-serif;  
   display: grid;
   max-width: 100vh;
   margin: auto;
-  font-size: 0.5rem;
 }
 
 
 header
 {
 background-color :rgb(23, 187, 45); 
+border-radius: 5px;
 width:auto;
 height:auto ;  
+margin: 1rem;
 }
 .logo 
 {
@@ -29,7 +29,7 @@ h1
 display: grid;
 text-align:center;
 font-size:xx-large;
-color:rgb(23, 187, 45);
+color:rgb(15, 116, 30);
 }
 
 h2
@@ -37,7 +37,7 @@ h2
 display: grid;
 text-align:center;
 font-size:xx-large;
-color:rgb(23, 187, 45);
+color:rgb(15, 116, 30);
 text-decoration: none;
 }
 
@@ -51,7 +51,7 @@ text-decoration: none;
   justify-content: center;
   margin-top: 30px;
   border-radius: 2dvh;
-  background: url('https://www.anjoubleucommunaute.fr/medias/2022/02/friends-in-car-having-trip-together-scaled.jpg') center/cover no-repeat;
+  background: url('../Pictures/friends-in-car-having-trip-together-scaled.jpg') center/cover no-repeat;
 }
 
 .a
@@ -64,7 +64,7 @@ text-decoration: none;
   justify-content:center;
   margin-top: 30px;
   border-radius: 2dvh;
-  background: url('https://www.tarif-etudiant.com/img/u/1/tarif-etudiant-velo-paris-smovengo.jpg') top/cover no-repeat;
+  background: url('../Pictures/tarif-etudiant-velo-paris-smovengo.jpg') top/cover no-repeat;
 }
 .lien_accueil
 {
@@ -83,30 +83,27 @@ footer
 {
   display: grid;
   grid-template-columns: 1fr 1fr;
+  margin-top: 5dvh;
   margin-bottom: 3dvh;
-  margin-left: 20dvh;
-
+  text-align: center;
 }
 p
 {
-  text-shadow:black 1px 1px 1px;
-  color:rgb(23, 187, 45);
+  text-shadow: #204423 1px 1px 1px;
+  color:rgb(15, 116, 30);
+  font-size: larger;
 }
 
 
 h1, h2, .a *, .b * {
-  text-shadow:black 2px 2px 2px;
+  text-shadow: #204423 2px 2px 2px;
 }
 
-img#img_velo
+img.img_velo
 {
-  display: grid; 
-  border-radius: 1%;
-  width:60em;
-  height:35em;
-  margin-right: 3rem;
-  margin-left: 2rem;
- 
+  border-radius: 5px;
+  width: 100%;
+  height: auto;
 }
 
 a
