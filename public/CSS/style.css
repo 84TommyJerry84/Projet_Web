@@ -10,18 +10,13 @@ body
 
 header
 {
-background-color:rgb(23, 187, 45);
+  background-color :rgb(23, 187, 45); 
+/*background-color:rgb(23, 187, 45);*/
 width:auto;
-height:auto ;
-  
+height:auto ;  
 }
-
-a 
+.logo 
 {
-  text-decoration: none;
-}
-
-.logo {
 display: flex;
 align-items: center;
 padding: 1vh;
@@ -48,6 +43,7 @@ text-decoration: none;
 
 .b
 {
+  
   display: grid;
   height:30vh;
   width: auto;
@@ -60,6 +56,7 @@ text-decoration: none;
 
 .a
 {
+  
   display: grid;
   height: 30vh;
   width: auto;
@@ -69,7 +66,10 @@ text-decoration: none;
   border-radius: 2dvh;
   background: url('https://www.tarif-etudiant.com/img/u/1/tarif-etudiant-velo-paris-smovengo.jpg') top/cover no-repeat;
 }
-
+.lien_accueil
+{
+  text-decoration: none;
+}
 .navbar
 {
   display: inline-block;
@@ -89,15 +89,18 @@ footer
 }
 p
 {
+ 
   color:rgb(23, 187, 45);
 }
 img
 {
   display: grid; 
-  border-radius: 2%;
-  width: 90vh;
-  height: 50vh;
-  align-content: center;
+  border-radius: 1%;
+  width:60em;
+  height:35em;
+  margin-right: 3rem;
+  margin-left: 2rem;
+ 
   
 }
 .logo
@@ -107,17 +110,28 @@ img
 }
 a
 {
-  text-decoration: none;
   color: #222020;
   padding: 2vh; 
-  
 }
-ul>li
+ul
 {
-
-  list-style-type: disc;
-
+  list-style-type:none;
+  padding: 0;
+  margin: 0;
 }
-
-
+li::before{
+  display: inline-block;
+  position: relative;
+  width: 2rem;
+  height: 1rem;
+  top: 0.2rem;  
+  margin: 0.5rem;
+  content: "";
+  background-image: url(/Pictures/fleche_bis.png);
+  background-size:cover;
+}
+p,li
+{
+  text-align: justify;
+}
 
