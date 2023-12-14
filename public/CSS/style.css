@@ -134,4 +134,13 @@ p,li
 {
   text-align: justify;
 }
+@media(max-width: 700px){ 
+
+  body
+  {
+    white-space:nowrap;
+    
+  }
+
+}
 
