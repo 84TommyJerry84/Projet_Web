@@ -1,93 +1,206 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
+
   <head>
     <meta charset="utf-8">
     <meta name="generator" content="GitLab Pages">
     <title>Covoiturage IUT Lyon 1</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="form_style.css">
     <link rel="stylesheet" href="CSS/style.css">
+    
   </head>
-  <body>
-    <h1>Hello World!</h1>
+  <header>
+
     <div class="navbar">
-      <a href="https://pages.gitlab.io/plain-html/">Plain HTML Example</a>
-      <a href="https://gitlab.com/pages/plain-html/">Repository</a>
-      <a href="https://gitlab.com/pages/">Other Examples</a>
+        <a href="/index.html">Accueil</a>
+        <a href="/velo.html">Solution à deux roues</a>
     </div>
 
+    <img class="logo" src="https://lukamaret.com/img/Lyon-1-Claude-Bernard.png"> 
+ 
+    </header>
+  <body>
+
+    <h1>S'inscire pour le covoiturage</h1>
+    
     <form action=https://perso.liris.cnrs.fr/pierre-antoine.champin/enseignement/intro-web/_static/formproc/debug method="GET">
-        <fieldset>
-            <legend>Taille</legend>
-            <label>
-                <input name="taille" type="radio" value="li">
-                Petite
-            </label>
-            <label>
-                <input name="taille" type="radio" checked value="no">
-                Normal
-            </label>
-            <label>
-                <input name="taille" type="radio" value="bi">
-                Grande
-            </label>
-            <label>
-                <input name="calzone" type="checkbox" value="ca">
-                Calzone
-            </label>
+
+        <fieldset id="identite">
+            <legend>Vous êtes :</legend>
+        
+            <div class="formdiv">
+                <label for="fname">
+                    Prénom :
+                </label>
+                <input id="fname" name="fname" type="text">
+            </div>
+
+            <div class="formdiv">
+                <label for="lname">
+                    Nom :
+                </label>
+                <input id="lname" name="lname" type="text">
+            </div>
+
+            <div class="formdiv">
+                <label for="age">
+                    Âge :
+                </label>
+                <input id="age" name="age" type="number" min="17" max="100">
+            </div>
+
+            <div class="formdiv">
+                <label for="sexe">
+                    Sexe :
+                </label>
+                <select id="sexe" name="sexe">
+                    <option value="NaN">Non spécifié</option>
+                    <option value="Ho">Homme</option>
+                    <option value="Fe">Femme</option>
+                    <option value="Au">Autre</option>
+                </select>
+            </div>
+
         </fieldset>
-        <fieldset>
-            <legend>Base</legend>
-            <label>
-                <input name="base" type="radio" checked value="to">
-                Tomate
-            </label>
-            <label>
-                <input name="base" type="radio" value="cr">
-                Crème
-            </label>
-        </fieldset>  
-        <fieldset>
-              <legend>Ingredients</legend>
-              <label>
-                  <input name="garniture" type="checkbox" checked value="che">
-                  Fromage
-              </label>
-              <label>
-                  <input name="garniture" type="checkbox" value="ol">
-                  Olive
-              </label>
-              <label>
-                  <input name="garniture" type="checkbox" value="mu">
-                  Champignon
-              </label>
-              <label>
-                  <input name="garniture" type="checkbox" value="ha">
-                  Jambon
-              </label>
-              <label>
-                  <input name="garniture" type="checkbox" value="chi">
-                  Poulet
-              </label>
-              <label>
-                  <input name="garniture" type="checkbox" value="an">
-                  Ananas
-              </label>
+
+        <fieldset class="field">
+            <legend>Comment vous contactez ?</legend>
+
+            <div class="formdiv">
+                <label for="mail">
+                    Mail :
+                </label>
+                <input id="mail" name="mail" type="text"> 
+            </div>
+
+            <div class="formdiv">
+                <label for="tel">
+                    Téléphone :
+                </label>
+                <input id="tel" name="tel" type="text">
+            </div>
+
         </fieldset>
-        <fieldset>
-              <legend>Informations sur la livraison</legend>
-              <label>
-                  Mail :
-                  <input name="mail" type="text"> 
-              </label>
-              <label>
-                  Adresse :
-                  <input name="adresse" type="text"> 
-               </label>
-              
+
+        <fieldset class="field">
+            <legend>Où est ce que vous habitez ?</legend>
+
+            <div class="formdiv">
+                <label for="vil">
+                    Ville :
+                </label>
+                <input id="vil" name="vil" type="text">
+            </div>
+
+            <div class="formdiv">
+                <label for="adr">
+                    Adresse :
+                </label>
+                <input id="adr" name="adr" type="text"> 
+            </div>
+        
         </fieldset>
-  
-      
-          <button type="submit">Commander</button>
-      </form>
+
+        <fieldset class="field">
+            <legend>Où est ce que vous étudiez ?</legend>
+            
+            <div class="formdiv">
+                <label for="camp">
+                    Campus :
+                </label>
+                <input id="camp" name="camp" type="text">
+            </div>
+
+            <div class="formdiv">
+                <label for="dep">
+                    Formation :
+                </label>
+                <input id="dep" name="dep" type="text">
+            </div>
+
+        </fieldset>
+
+        <fieldset id="dispo">   
+            <legend>Vos horaires :</legend>
+
+            <div id="statusdispo">
+                <input id="pass" name="status" type="radio" value="pass">
+                <label for="pass">
+                    Passager
+                </label>
+
+                <input id="cond" name="status" type="radio" value="cond">
+                <label for="cond">
+                    Conducteur
+                </label>
+            </div>
+
+            <table>
+                <tbody>
+                    <tr id="horaire">
+                        <th>#</th>
+                        <th>8h</th>
+                        <th>10h</th>
+                        <th>16h</th>
+                        <th>18h</th>
+                    </tr>
+                        
+                    <tr id="lundi">
+                        <th>lundi</th>
+                        <td><label class="cblabel"><input id="lu8" name="lu8" type="checkbox"></label></td>
+                        <td><label class="cblabel"><input id="lu10" name="lu10" type="checkbox"></label></td>
+                        <td><label class="cblabel"><input id="lu16" name="lu16" type="checkbox"></label></td>
+                        <td><label class="cblabel"><input id="lu18" name="lu18" type="checkbox"></label></td>
+                    </tr>
+                        
+                    <tr id="mardi">
+                        <th>mardi</th>
+                        <td><label class="cblabel"><input id="ma8" name="ma8" type="checkbox"></label></td>
+                        <td><label class="cblabel"><input id="ma10" name="ma10" type="checkbox"></label></td>
+                        <td><label class="cblabel"><input id="ma16" name="ma16" type="checkbox"></label></td>
+                        <td><label class="cblabel"><input id="ma18" name="ma18" type="checkbox"></label></td>
+                    </tr>
+                        
+                    <tr id="mercredi">
+                        <th>mercredi</th>
+                        <td><label class="cblabel"><input id="me8" name="me8" type="checkbox"></label></td>
+                        <td><label class="cblabel"><input id="me10" name="me10" type="checkbox"></label></td>
+                        <td><label class="cblabel"><input id="me16" name="me16" type="checkbox"></label></td>
+                        <td><label class="cblabel"><input id="me18" name="me18" type="checkbox"></label></td>
+                    </tr>
+                        
+                    <tr id="jeudi">
+                        <th>jeudi</th>
+                        <td><label class="cblabel"><input id="je8" name="je8" type="checkbox"></label></td>
+                        <td><label class="cblabel"><input id="je10" name="je10" type="checkbox"></label></td>
+                        <td><label class="cblabel"><input id="je16" name="je16" type="checkbox"></label></td>
+                        <td><label class="cblabel"><input id="je18" name="je18" type="checkbox"></label></td>
+                    </tr>
+                        
+                    <tr id="vendredi">
+                        <th>vendredi</th>
+                        <td><label class="cblabel"><input id="ve8" name="ve8" type="checkbox"></label></td>
+                        <td><label class="cblabel"><input id="ve10" name="ve10" type="checkbox"></label></td>
+                        <td><label class="cblabel"><input id="ve16" name="ve16" type="checkbox"></label></td>
+                        <td><label class="cblabel"><input id="ve18" name="ve18" type="checkbox"></label></td>
+                    </tr> 
+                </tbody>
+            </table>
+
+
+
+
+        </fieldset>
+
+        <button type="submit">S'inscrire</button>
+
+    </form>
+
+    <footer>
+        <div>Bastien DURAND</div> 
+        <div>Touhami BOUGHRARA</div>     
+    </footer>
 
   </body>
 </html>

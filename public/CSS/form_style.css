@@ -1,0 +1,92 @@
+body {
+    display: grid;
+    max-width: 100vh;
+    margin: auto;
+}
+
+form {
+    max-width: 75%;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+}
+
+fieldset {
+  border-radius: 5px;
+}
+
+fieldset:nth-of-type(even) {
+  background-color: gainsboro;
+  margin: 1rem 0 1rem 0;
+}
+
+fieldset:not(fieldset#dispo) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    text-align: center;
+}
+
+div.formdiv {
+  padding: 0.2rem;
+}
+
+legend {
+    font-weight: bold;
+}
+
+table { 
+    width:100%; 
+}
+
+tbody {
+    display:flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+th, td {
+    display: block;
+    padding: 10px;
+    border: 1px solid black;
+    min-width: 4rem;
+    text-align: center;
+}
+
+input[type=checkbox] {
+    margin: 0;
+}
+
+label.cblabel {
+    padding: 0.6rem;
+}
+
+button {
+    margin: 1rem 0;
+}
+  
+@media (max-width: 700px) {
+
+    fieldset:not(fieldset#dispo) {
+        grid-template-columns: 1fr;
+        min-width: 17.4rem;
+    }
+
+    div:not(div#statusdispo, div.navbar) {
+        max-width: 11rem;
+    }
+
+    tbody {
+        flex-direction: column;
+    } 
+
+    tr {
+        display:flex;
+        flex-direction: row;
+    }
+
+    td, th {
+        flex: 1;
+        min-width: 1rem;
+        overflow:hidden
+    }
+}

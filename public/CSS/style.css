@@ -1,45 +1,117 @@
-body {
-  font-family: sans-serif;
+body 
+{
+  background: url('') center/cover no-repeat; /* Remplacez 'votre-image-de-fond.jpg' par le chemin de votre image */
+  font-family:Verdana, Geneva, Tahoma, sans-serif;  
+  display: grid;
+  max-width: 100vh;
   margin: auto;
-  max-width: 100vh;
 }
 
-.navbar {
-  background-color: #313236;
-  border-radius: 2px;
-  max-width: 100vh;
+
+header
+{
+background-color:rgb(23, 187, 45);
+width:auto;
+height:auto ;
+  
 }
 
-.navbar a {
-  color: #aaa;
-  display: inline-block;
-  font-size: 15px;
-  padding: 10px;
+a 
+{
   text-decoration: none;
 }
 
-.navbar a:hover {
-  color: #ffffff;
-}
-
-/*ajout TB*/
-img {
+.logo {
+display: flex;
+align-items: center;
 padding: 1vh;
-width : 100vh;
-height : 60vh;
+width : 50vh;
+height : 20vh;
 }
 
 h1
 {
-text-align: center;
+display: grid;
+text-align:center;
 font-size:xx-large;
+color:rgb(23, 187, 45);
 }
 
-.footer
+h2
 {
+display: grid;
 text-align:center;
-margin:auto;
-display:flex;
-width : 50vh;
-height : 20vh;
+font-size:xx-large;
+color:rgb(23, 187, 45);
+text-decoration: none;
 }
+
+.b
+{
+  display: grid;
+  height:30vh;
+  width: auto;
+  color: #fff;
+  justify-content: center;
+  margin-top: 30px;
+  border-radius: 2dvh;
+  background: url('https://www.anjoubleucommunaute.fr/medias/2022/02/friends-in-car-having-trip-together-scaled.jpg') center/cover no-repeat;
+}
+
+.a
+{
+  display: grid;
+  height: 30vh;
+  width: auto;
+  color: #fff;
+  justify-content:center;
+  margin-top: 30px;
+  border-radius: 2dvh;
+  background: url('https://www.tarif-etudiant.com/img/u/1/tarif-etudiant-velo-paris-smovengo.jpg') top/cover no-repeat;
+}
+
+.navbar
+{
+  display: inline-block;
+  text-align: left;
+  float: none;
+  padding: 0;
+  vertical-align: middle;
+  
+}
+footer
+{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-bottom: 3dvh;
+  margin-left: 20dvh;
+
+}
+p
+{
+  color:rgb(23, 187, 45);
+}
+img
+{
+  display: grid; 
+  border-radius: 2%;
+  width: 90vh;
+  height: 50vh;
+  align-content: center;
+  
+}
+.logo
+{
+  height: 20vh;
+  width:auto;
+}
+a
+{
+  text-decoration: none;
+  color: #222020;
+  padding: 2vh; 
+  
+}
+
+
+
