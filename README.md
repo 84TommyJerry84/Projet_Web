@@ -33,6 +33,7 @@ Problèmes rencontrés:
 
 > (Dans le formulaire) text-overflow: ""; retourne une erreur lors de la vérification du code CSS sur https://jigsaw.w3.org/css-validator/validator. Cependant nous l'avons délibérement laissé car nous pensons que cela ne pose pas de réel problème technique, et nous n'avons pas trouvé d'alternatives qui coupait le nom des jours de cette manière. 
 text-overflow: clip; ne marchait pas car le nom des jours était coupé à la bordure de la case de la table, et changer le margin ou padding ne donnait pas de résultat concluant.
+> (Dans le formulaire) L'erreur WAVE 'Empty form label' issue des labels contenant chaque checkbox est inévitable car rajouter un caractère ramènerait à casser la structure de la table en mettant le caractère dans chaque case (le but étant d'avoir seulement la checkbox présente). Comme au-dessus, cette erreur n'a pas d'incidence technique et fonctionnel sur le formulaire, et le problème d'accessiblité qui lui est lié ne présente pas une réelle pertinence (vu que c'est une simple checkbox qui n'a pas un but informatique).
 
 Améliorations possibles:
 
